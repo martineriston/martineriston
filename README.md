@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>✏️ Backend Developer who spends most days building and maintaining financial apps. I focus on keeping systems reliable and secure dealing with complex database logic, transaction reconciliation, and API integrations.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
