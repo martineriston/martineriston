@@ -7,15 +7,13 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=martineriston&show_icons=true&theme=tokyonight" alt="martineriston's GitHub Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=martineriston&layout=compact&theme=tokyonight" alt="Most Used Languages" />
-</p>
-
-<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=martineriston"><img src="https://www.gitskins.com/api/section/stats?username=martineriston&theme=github-dark&mode=dark" alt="martineriston's GitHub Stats" width="49%" /></a> -->
   <img src="https://streak-stats.demolab.com/?user=martineriston&theme=nightowl&hide_border=true&cache_seconds=86400" alt="martineriston's GitHub Streak"  />
 </p>
 
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=martineriston&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=martineriston&theme=github-dark&mode=dark" alt="Martin Eriston's GitHub Trophies" />
 </p>
